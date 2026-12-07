@@ -55,14 +55,14 @@ function Pitch() {
 export function HeroVisual() {
   const sk = squadSkills(players, 'U13')
   return (
-    <div className="relative">
+    <div className="relative sm:mb-16">
       <Frame title="pitchpath / demo / squad · U13">
         <p className="text-[13px] text-muted">Northfield Youth Academy · U13 · {sk[0].latest}</p>
         <p className="font-display text-xl font-semibold">Average skill scores</p>
         <div className="mt-4"><Bars rows={sk} /></div>
         <p className="mt-4 flex items-center gap-2 rounded-lg bg-err-soft/60 px-3 py-2 text-[13px]"><AlertTriangle size={14} className="shrink-0 text-err" aria-hidden="true" /> First touch dropped since last month: it leads this week’s plan.</p>
       </Frame>
-      <div className="card absolute -bottom-8 -left-4 hidden w-56 p-3 sm:block" aria-hidden="true">
+      <div className="card absolute -bottom-20 -left-4 hidden w-56 p-3 sm:block" aria-hidden="true">
         <p className="flex items-center gap-1.5 font-mono text-[11px] text-muted"><Video size={12} /> 30 m sprint · DEMO-P109</p>
         <p className="mt-1 font-display text-2xl font-semibold">{players[8].tests['2026-11'].sprint30.value} s</p>
         <p className="text-[11.5px] text-ok">Measured · linked to clip</p>
