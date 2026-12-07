@@ -165,6 +165,11 @@ export default function Contact() {
           <div className="rounded-2xl border border-line p-6">
             <h2 className="text-lg font-semibold">Email us directly</h2>
             <a className="link mt-2 inline-flex items-center gap-2" href={`mailto:${company.email}`}><Mail size={16} aria-hidden="true" />{company.email}</a>
+            {company.linkedin && (
+              <p className="mt-2 text-[14.5px] text-ink-2">
+                Company page: <a className="link" href={company.linkedin} rel="noopener noreferrer" target="_blank">{company.name} on LinkedIn</a>
+              </p>
+            )}
             <p className="mt-3 text-[14px] text-muted">{company.status}</p>
           </div>
         </aside>

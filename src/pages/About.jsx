@@ -22,6 +22,9 @@ export default function About() {
             <div><dt className="text-[12px] font-semibold uppercase tracking-wider text-muted">Stage</dt><dd className="mt-1">Building initial product</dd></div>
             <div><dt className="text-[12px] font-semibold uppercase tracking-wider text-muted">First market</dt><dd className="mt-1">Youth academies in Lagos, Abuja and the South-West</dd></div>
             <div><dt className="text-[12px] font-semibold uppercase tracking-wider text-muted">Contact</dt><dd className="mt-1"><a className="link" href={`mailto:${company.email}`}>{company.email}</a></dd></div>
+            {company.linkedin && (
+              <div><dt className="text-[12px] font-semibold uppercase tracking-wider text-muted">Company page</dt><dd className="mt-1"><a className="link" href={company.linkedin} rel="noopener noreferrer" target="_blank">{company.name} on LinkedIn</a></dd></div>
+            )}
           </dl>
         </div>
       </section>

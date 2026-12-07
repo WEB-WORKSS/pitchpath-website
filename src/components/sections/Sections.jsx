@@ -474,6 +474,13 @@ export function TeamSection({ headingAs = 'h2' }) {
               </div>
             </article>
           ))}
+          {company.linkedin && (
+            <p className="text-[15px] text-ink-2">
+              <a className="link inline-flex items-center gap-1" href={company.linkedin} rel="noopener noreferrer" target="_blank">
+                {company.name} company page on LinkedIn <ArrowRight size={14} aria-hidden="true" />
+              </a>
+            </p>
+          )}
         </div>
         <div className="rounded-2xl border border-dashed border-line p-7">
           <h3 className="text-lg font-semibold">Who we’d like to hear from</h3>

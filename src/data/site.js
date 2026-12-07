@@ -5,6 +5,7 @@ export const company = {
   domain: 'pitchpath.space',
   url: 'https://www.pitchpath.space',
   email: 'hameedah@pitchpath.space',
+  linkedin: 'https://www.linkedin.com/company/pitch-path',
   foundingYear: 2026,
   tagline: 'Phone-based player development for football academies',
   slogan: 'Train, track and showcase players with just a phone.',

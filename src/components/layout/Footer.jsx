@@ -12,6 +12,13 @@ export function Footer() {
           <p className="mt-5 text-[15px]">
             <a className="text-card underline decoration-card/30 underline-offset-4 hover:decoration-card" href={`mailto:${company.email}`}>{company.email}</a>
           </p>
+          {company.linkedin && (
+            <p className="mt-2 text-[15px]">
+              <a className="text-card underline decoration-card/30 underline-offset-4 hover:decoration-card" href={company.linkedin} rel="noopener noreferrer" target="_blank">
+                {company.name} company page on LinkedIn
+              </a>
+            </p>
+          )}
           <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-card/20 px-3 py-1 text-[13px]">
             <span className="h-2 w-2 rounded-full bg-gold" aria-hidden="true" /> {company.status}
           </p>
