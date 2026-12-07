@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /demo/players/
+
+Sitemap: https://www.pitchpath.space/sitemap.xml
